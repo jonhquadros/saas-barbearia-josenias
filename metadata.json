@@ -1,0 +1,6 @@
+{
+  "name": "Legacy Barbershop",
+  "description": "Premium barbershop booking web application with client appointment scheduling, admin dashboard, schedule management, and monthly reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
